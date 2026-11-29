@@ -1,13 +1,5 @@
 <div align="center">
-
-<img src="DonDew Banner.png" alt="Dewmika Senarathna - Don Dew banner"/>
-
----
-
-<br>
-
-<div align="center">
-  <img src="logo2 New.png" alt="Don Dew Logo" width="200">
+  <img src="logo2 New.png" alt="Don Dew Logo" width="100">
 </div>
 
 <h3>✨ Ignite Purpose, Elevate Passion, Shape the Future. ✨</h3>

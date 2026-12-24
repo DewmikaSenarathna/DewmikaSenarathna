@@ -2,7 +2,9 @@
   <img src="logo2 New.png" alt="Don Dew Logo" width="100">
 </div>
 
+<div align="center">
 <h3>✨ Ignite Purpose, Elevate Passion, Shape the Future. ✨</h3>
+</div>
 
 <h3 align="center">Don Dew | Artificial Intelligence Enthusiast | AI Developer | Web & Mobile Application Developer | Passionate About Machine Learning, LLMs & Agentic AI | Building Intelligent Solutions for Real-World Impact</h3>
 
@@ -76,14 +78,16 @@ I work with **LLMs, RAG and Agentic AI**, ship **REST APIs** with FastAPI and Fl
 
 | Project | What it does | Tech |
 |:--|:--|:--|
-| 🌾 **[AgriNova AI](https://github.com/DewmikaSenarathna?tab=repositories&q=agrinova)** | Agentic AI assistant giving explainable, source-backed agricultural recommendations using LLMs, RAG and semantic search | `Python` `FastAPI` `LangGraph` `LangChain` `Llama 3` `ChromaDB` `PostgreSQL` `Docker` |
-| 🎧 **[NexusSupport AI](https://github.com/DewmikaSenarathna?tab=repositories&q=nexussupport)** | End-to-end AI customer support platform: classifies queries, retrieves knowledge, generates grounded answers and handles escalation | `PyTorch` `DistilBERT` `FAISS` `RAG` `FastAPI` `Streamlit` `Docker` |
-| 🚗 **[RoadVisionAI](https://github.com/DewmikaSenarathna?tab=repositories&q=roadvision)** | Accident risk prediction from weather, road and environmental data, with a Flask API and a Flutter mobile app | `Scikit-learn` `Pandas` `Flask` `Flutter` |
-| 🌧️ **[NimbusAI](https://github.com/DewmikaSenarathna?tab=repositories&q=nimbus)** | GNSS + TinyML proof of concept for real-time rainfall detection and short-term prediction, with a Flutter dashboard | `TensorFlow Lite` `STM32` `Firebase` `Flutter` |
-| 🩺 **[DonDew HealthSense](https://github.com/DewmikaSenarathna?tab=repositories&q=healthsense)** | ML and NLP symptom checker for health prediction, served through a Flask REST API | `Scikit-learn` `NLP` `Flask` |
-| 🏫 **[TimelyX](https://github.com/DewmikaSenarathna?tab=repositories&q=timelyx)** | MERN lecture hall management: scheduling, conflict detection, JWT auth and role-based access control | `MongoDB` `Express` `React` `Node.js` |
-| 🏗️ **[CostBeam](https://github.com/DewmikaSenarathna?tab=repositories&q=costbeam)** | Construction management platform for expense tracking, profit analysis and inventory | `PHP` `MySQL` `JavaScript` |
-| 🧪 **[Lab Rescheduling System](https://github.com/DewmikaSenarathna?tab=repositories&q=lab)** | Academic workflow automation for lab rescheduling, attendance and approvals with role permissions | `PHP` `MySQL` `Bootstrap` |
+| 🌾 **[AgriNova AI](https://github.com/DewmikaSenarathna/AgriNova-AI.git)** | Agentic AI agricultural assistant providing explainable, source-backed recommendations using LLMs, RAG and semantic search. | `Python` `FastAPI` `LangGraph` `LangChain` `Llama 3` `ChromaDB` `PostgreSQL` `Docker` |
+| 🎧 **[NexusSupport AI](https://github.com/DewmikaSenarathna/NexusSupport-AI.git)** | AI-powered customer support platform that classifies queries, retrieves relevant knowledge, generates grounded responses and handles escalations. | `Python` `PyTorch` `DistilBERT` `FAISS` `RAG` `FastAPI` `Streamlit` `Docker` |
+| 🚗 **[RoadVisionAI](https://github.com/DewmikaSenarathna/RoadVision-AI.git)** | AI-powered road accident risk prediction system using weather, road and environmental data, integrated with a mobile application. | `Python` `Scikit-learn` `Pandas` `Flask` `Flutter` |
+| 🌧️ **[NimbusAI](https://github.com/DewmikaSenarathna/Gnss-rainfall-detection-tinyML.git)** | GNSS and TinyML-based rainfall detection and short-term prediction system with a mobile monitoring dashboard. | `TensorFlow Lite` `STM32` `Firebase` `Flutter` |
+| 🏫 **[TimelyX](https://github.com/DewmikaSenarathna/Lecture-hall-management.git)** | MERN-based lecture hall management platform featuring scheduling, conflict detection, JWT authentication and role-based access control. | `MongoDB` `Express.js` `React` `Node.js` |
+| 🧠 **[TalentIQ](https://github.com/DewmikaSenarathna/TalentIQ.git)** | AI-powered applicant tracking platform that automates CV screening, candidate-job matching and candidate ranking to support recruitment decisions. | `TypeScript` `React` `Node.js` `Express.js` `MongoDB` `JWT` |
+| 🏥 **[MediLink](https://github.com/DewmikaSenarathna/MediLink-HealthCare-Platform.git)** | Full-stack healthcare platform simplifying doctor discovery, appointment booking, medicine availability checking and healthcare service management. | `React` `Node.js` `Express.js` `MongoDB` `JWT` |
+| 🛒 **[Prodexa](https://github.com/DewmikaSenarathna/Prodexa.git)** | Computer vision-based supermarket product analysis system for product detection, segmentation, classification, counting and statistical visualization. | `Python` `OpenCV` `NumPy` `SVM` `KNN` |
+| 🤖 **[Autonomous Line-Following Robot](https://github.com/DewmikaSenarathna/Autonomous-line-follower.git)** | ESP32-based autonomous mobile robot integrating line-following navigation, ultrasonic obstacle avoidance, color-based object detection and automated pick-and-place operations. | `ESP32` `Embedded C/C++` `IR Sensors` `Ultrasonic Sensor` `Color Sensor` `Servo Motors` `Robotics` `Automation` |
+| 🏗️ **[CostBeam](https://github.com/DewmikaSenarathna/CostBeam_Service_Management.git)** | Construction management platform for expense tracking, profit analysis and inventory management. | `PHP` `MySQL` `JavaScript` |
 
 ---
 
